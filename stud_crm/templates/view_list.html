@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1 style="text-align: center;">View Student List</h1>
+    <table>
+        <th>Student_Name</th>
+        <th>Roll_No</th>
+        <th>Department</th>
+        <th>Email</th>
+        <th>Marks</th>
+        {% for i in data %}
+        <tr>
+            <td>{{i.name}}</td>
+            <td>{{i.roll_no}}</td>
+            <td>{{i.dept}}</td>
+            <td>{{i.email}}</td>
+            <td>{{i.marks}}</td>
+        </tr>
+        {%endfor%}
+    </table>
+</body>
+</html>
